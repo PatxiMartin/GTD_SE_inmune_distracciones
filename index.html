@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interrupciones: Gestión de la Atención sin Estrés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Contenido</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text" id="progressText">0%</span>
+        </div>
+        
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#inicio" data-section="inicio" class="nav-link active">Inicio</a></li>
+            <li><a href="#intro" data-section="intro" class="nav-link">Presentación y Reflexión</a></li>
+            <li><a href="#gestion-atencion" data-section="gestion-atencion" class="nav-link">Gestión de la Atención</a></li>
+            <li><a href="#distracciones-internas" data-section="distracciones-internas" class="nav-link">Distracciones Internas</a></li>
+            <li><a href="#akrasia" data-section="akrasia" class="nav-link">Akrasia y Procrastinación</a></li>
+            <li><a href="#estrategia-1" data-section="estrategia-1" class="nav-link">Estrategia 1: Entorno</a></li>
+            <li><a href="#estrategia-2" data-section="estrategia-2" class="nav-link">Estrategia 2: Objetivos</a></li>
+            <li><a href="#estrategia-3" data-section="estrategia-3" class="nav-link">Estrategia 3: Mentalidad</a></li>
+            <li><a href="#call-to-action" data-section="call-to-action" class="nav-link">Llamada a la Acción</a></li>
+        </ul>
+        
+        <div class="sidebar-footer">
+            <button class="btn btn--secondary btn--sm" id="notesBtn">📝 Mis Notas</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Home Section -->
+        <section class="slide active" id="inicio">
+            <div class="slide-content">
+                <div class="hero-section">
+                    <h1 class="hero-title">Interrupciones: Gestión de la Atención sin Estrés</h1>
+                    <p class="hero-subtitle">Nir Eyal "Inmune a la distracción"</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">47</span>
+                            <span class="stat-label">segundos entre distracciones</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">23-25</span>
+                            <span class="stat-label">minutos para recuperar el foco</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">90%</span>
+                            <span class="stat-label">distracciones son internas</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <button class="btn btn--primary btn--lg" id="startCourse">Comenzar Curso</button>
+                        <button class="btn btn--outline btn--lg" id="quickAssessment">Evaluación Rápida</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section class="slide" id="intro">
+            <div class="slide-content">
+                <h2 class="slide-title">Presentación y Reflexión Inicial</h2>
+                
+                <div class="quote-box">
+                    <p class="quote-text">
+                        "Imagina tu atención como si fuera agua entre los dedos: fácil de perder y difícil de controlar."
+                    </p>
+                </div>
+
+                <div class="content-block">
+                    <p>En un mundo pensado para robar el enfoque, todos lidiamos con constantes distracciones en el trabajo, desde el móvil hasta las interrupciones de compañeros. Pero la buena noticia es que la atención puede entrenarse y recuperarse, y hoy descubrirás cómo lograrlo.</p>
+                </div>
+
+                <div class="interactive-element">
+                    <h3 class="question-title">¿Qué se necesita para poder controlar tu mente?</h3>
+                    <div class="reflection-box">
+                        <p>A veces comemos cuando no tenemos hambre, solo por ansiedad. Comemos para escapar del malestar. Sabemos que no es bueno hacerlo, sin embargo... lo hacemos.</p>
+                        <p><strong>Entonces ¿Es posible CONTROLAR NUESTRA mente para vivir como queremos?</strong></p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Reflexiona sobre tus propias distracciones:</label>
+                        <textarea class="form-control" rows="3" placeholder="¿Cuándo te distraes más? ¿Qué intentas evitar cuando lo haces?"></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attention Management Section -->
+        <section class="slide" id="gestion-atencion">
+            <div class="slide-content">
+                <h2 class="slide-title">Gestión de la Atención</h2>
+                
+                <div class="highlight-box">
+                    <p>Lo realmente importante es <strong>APRENDER A GESTIONAR NUESTRA ATENCIÓN</strong>, para prestar atención a lo que importa.</p>
+                </div>
+
+                <div class="example-card">
+                    <h3>Ejemplo Práctico</h3>
+                    <p>Si hablamos de la vida privada, quizás la forma más efectiva de ayudar como ciudadano no es consumir las noticias negativas que aparecen todos los días, sino <strong>ayudando 2h/semana dando de comer a personas que lo necesitan</strong>.</p>
+                    <div class="comparison">
+                        <div class="comparison-item good">
+                            <span>✓</span> ESTO ES HACER UN MUNDO MEJOR
+                        </div>
+                        <div class="comparison-item bad">
+                            <span>✗</span> Hacer scroll continuo en RRSS
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-card">
+                    <h3>Paradojas de la Tecnología</h3>
+                    <p>No podemos dejar de usarlas aunque queramos. Todo se está volviendo digital.</p>
+                    <div class="story-text">
+                        <p><em>"El otro día sacamos un álbum de fotos antiguos en casa, y cuando las estábamos viendo las niñas hacían el gesto con los dedos para AMPLIAR LA FOTO, como en un dispositivo móvil. La tecnología 'nos come' y está integrada en nuestras vidas."</em></p>
+                    </div>
+                </div>
+
+                <div class="interactive-element">
+                    <h3>¿Te identificas?</h3>
+                    <div class="checkbox-group">
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Ya no puedo pagar una cena a medias con billetes - "solo tengo BIZUM"
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Intento ampliar fotos físicas con gestos táctiles
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Reviso el móvil automáticamente sin razón aparente
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internal Distractions Section -->
+        <section class="slide" id="distracciones-internas">
+            <div class="slide-content">
+                <h2 class="slide-title">Distracciones Internas</h2>
+                
+                <div class="stat-highlight">
+                    <span class="big-number">90%</span>
+                    <p>de nuestras distracciones son <strong>INTERNAS</strong></p>
+                </div>
+
+                <div class="content-block">
+                    <p>Miramos la notificación del whatsapp porque estamos tratando de escapar de algo:</p>
+                    <ul class="distraction-list">
+                        <li>Ese informe tedioso y aburrido</li>
+                        <li>Esa llamada incómoda que no queremos hacer</li>
+                        <li>Esa reunión en la que sabemos que no avanzaremos nada</li>
+                        <li>Ese correo sorpresa de última hora...</li>
+                    </ul>
+                </div>
+
+                <div class="concept-card">
+                    <h3>Una Vida Indistraible</h3>
+                    <p class="concept-text">Una vida sin distracciones te convierte en la persona que <strong>HACE LO QUE DICE QUE VA A HACER</strong>.</p>
+                </div>
+
+                <div class="example-section">
+                    <h3>Ejemplo: El Gimnasio</h3>
+                    <div class="two-columns">
+                        <div class="column easy">
+                            <h4>FÁCIL</h4>
+                            <p>Apuntarse al gimnasio. Vas, pagas y... ¡ya estás apuntado!</p>
+                        </div>
+                        <div class="column difficult">
+                            <h4>DIFÍCIL</h4>
+                            <p>Ir TODOS los días a esa hora, haga frío o calor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-section">
+                    <h3>Autoevaluación</h3>
+                    <div class="quiz-question">
+                        <p><strong>¿Cuántas veces has demorado la atención a tus hijos, pareja o amigos por terminar esa tarea que "iba a relanzar tu carrera"?</strong></p>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q1" value="nunca"> Nunca</label>
+                            <label><input type="radio" name="q1" value="pocas"> Pocas veces</label>
+                            <label><input type="radio" name="q1" value="varias"> Varias veces</label>
+                            <label><input type="radio" name="q1" value="muchas"> Muchas veces</label>
+                        </div>
+                        <p class="reflection-prompt">¿Mereció la pena?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Akrasia Section -->
+        <section class="slide" id="akrasia">
+            <div class="slide-content">
+                <h2 class="slide-title">Akrasia y Procrastinación</h2>
+                
+                <div class="definition-card">
+                    <h3>¿Qué es Akrasia?</h3>
+                    <p>La palabra griega que describe la tendencia a hacer cosas que se saben incorrectas es <strong>"akrasia" (ἀκρασία)</strong>.</p>
+                    <p class="etymology">Proviene del griego antiguo y se traduce literalmente como "falta de dominio" o "incontinencia" sobre uno mismo.</p>
+                    <p><em>Platón ya emplea el concepto en sus diálogos para discutir por qué las personas actúan en contra de su propio conocimiento del bien.</em></p>
+                </div>
+
+                <div class="modern-term">
+                    <p>Sería la moderna <strong>"procrastinación"</strong>. No sé cuál de las dos es más difícil de pronunciar.</p>
+                </div>
+
+                <div class="key-concepts">
+                    <h3>Solo hay 2 tipos de acciones:</h3>
+                    <div class="two-concepts">
+                        <div class="concept-item traction">
+                            <h4>TRACCIÓN</h4>
+                            <p>Cualquier cosa que te lleva a hacer lo que quieres hacer</p>
+                        </div>
+                        <div class="concept-item distraction">
+                            <h4>DISTRACCIÓN</h4>
+                            <p>Básicamente, todo el resto</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-box">
+                    <p class="key-insight">"Todo lo que haces realmente es intentar escapar del MALESTAR"</p>
+                    <p>Así que la gestión del tiempo es <strong>gestión del malestar</strong>.</p>
+                </div>
+
+                <div class="interactive-element">
+                    <h3>Identifica tus Disparadores</h3>
+                    <div class="form-group">
+                        <label class="form-label">¿Qué te hace pasar de TRACCIÓN a DISTRACCIÓN?</label>
+                        <textarea class="form-control" rows="3" placeholder="Ejemplo: Cuando tengo que tomar una decisión difícil, empiezo a revisar emails..."></textarea>
+                    </div>
+                    
+                    <div class="trigger-questions">
+                        <h4>Preguntas para reflexionar:</h4>
+                        <ul>
+                            <li>¿Dónde están mis disparadores internos o externos?</li>
+                            <li>¿Qué me lleva a hacer algo? ¿Placer? ¿Dolor? ¿Recompensas o castigos?</li>
+                            <li>¿PARA QUÉ quiero escapar de esa tarea?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategy 1 Section -->
+        <section class="slide" id="estrategia-1">
+            <div class="slide-content">
+                <h2 class="slide-title">Estrategia 1: Elimina las Distracciones Fáciles</h2>
+                <p class="slide-subtitle">Diseño de Entorno</p>
+                
+                <div class="warning-stat">
+                    <p>⚠️ Se necesitan entre <strong>23 y 25 minutos</strong> para recuperar la concentración plena. ESTO ES SERIO.</p>
+                </div>
+
+                <div class="strategy-intro">
+                    <p>El entorno es la primera línea de defensa, como los <strong>MUROS DE TU CASTILLO</strong>.</p>
+                </div>
+
+                <div class="environment-elements">
+                    <div class="element-card">
+                        <h3>🚪 Puertas</h3>
+                        <p>Si tienes un despacho para ti solo, o incluso compartido <strong>"CIERRA PUERTAS"</strong>. Una puerta abierta... SIEMPRE invita a entrar.</p>
+                        <div class="tip">
+                            <p><em>Tip: Coloca una señal en la manilla como en los hoteles ("no molestar")</em></p>
+                        </div>
+                    </div>
+
+                    <div class="element-card">
+                        <h3>🪟 Ventanas</h3>
+                        <p>Las ventanas pueden ser una fuente de distracción, si lo que ves fuera "te atrae" o es más atractivo que lo de dentro.</p>
+                        <div class="tip">
+                            <p><em>Solución: Vinilo translúcido en la mitad inferior para mantener la luz pero evitar distracciones visuales.</em></p>
+                        </div>
+                    </div>
+
+                    <div class="element-card">
+                        <h3>🗃️ Mesa de Trabajo</h3>
+                        <p><strong>El cerebro se fija en "lo extraordinario"</strong>. Así que mantén tu mesa despejada... casi vacía.</p>
+                        <p>En una mesa sin muchas cosas, lo extraordinario es tener un papel encima de ella.</p>
+                        <div class="action-item">
+                            <label class="checkbox-item">
+                                <input type="checkbox"> Eliminar TODO lo que no tenga que ver con el trabajo actual
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="element-card">
+                        <h3>📱 Teléfono</h3>
+                        <p>Mantener el móvil fuera de la vista reduce la pérdida de concentración, <strong>incluso cuando está apagado</strong>.</p>
+                        <div class="phone-rules">
+                            <p><strong>Reglas del móvil:</strong></p>
+                            <ul>
+                                <li>Lejos de la vista y mejor lejos del alcance</li>
+                                <li>Desactiva TODAS las notificaciones</li>
+                                <li>Reactiva solo las realmente imprescindibles</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="element-card">
+                        <h3>📧 Correo Electrónico</h3>
+                        <p>Solo este elemento daría para un curso monográfico de varios días.</p>
+                        <div class="email-strategy">
+                            <p><strong>Mi estrategia radical:</strong></p>
+                            <ul>
+                                <li>Solo abro el correo del trabajo a partir de las 12:00</li>
+                                <li>Lo abro 1 vez al día para procesar correos</li>
+                                <li>Correo personal: cada 2-3 días</li>
+                                <li>Sin notificaciones del correo en el escritorio</li>
+                            </ul>
+                        </div>
+                        <div class="gradual-approach">
+                            <p><em>Enfoque gradual: Pasar de 5 veces al día a solo 2.</em></p>
+                        </div>
+                    </div>
+
+                    <div class="element-card">
+                        <h3>🎧 Auriculares</h3>
+                        <p>Utiliza auriculares como señal de "no molestar" y comunica cuándo requieres máxima concentración.</p>
+                        <div class="headphones-strategy">
+                            <p><strong>Mi ritual:</strong></p>
+                            <p>Cuando tengo los auriculares puestos, mi equipo sabe que estoy en "modo trabajo profundo" o en una llamada. NO ME INTERRUMPEN.</p>
+                            <p><em>Uso ruido de lluvia (ruido blanco) que es más monótono que la música.</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="colleague-story">
+                    <h3>Manejando a los Compañeros</h3>
+                    <div class="story-box">
+                        <p><strong>Historia real:</strong></p>
+                        <p>Una vez llegó un compañero dejando un papel en mi mesa diciendo "Esto es urgente".</p>
+                        <p>Cogí el papel y lo coloqué en una "montaña de papeles en la Bandeja de Entrada".</p>
+                        <p>- Te he dicho que es Urgente – repitió</p>
+                        <p>- Lo sé, lo he colocado en la "montaña" de tareas URGENTES.</p>
+                        <p>- ¿Todo eso son tareas urgentes? – preguntó</p>
+                        <p>- SÍ, siempre dices que todo es URGENTE, así que está todo en la misma bandeja...</p>
+                    </div>
+                    <div class="urgency-system">
+                        <h4>Mi sistema de urgencias:</h4>
+                        <ul>
+                            <li><strong>URGENTE:</strong> Todas las tareas "urgentes" normales</li>
+                            <li><strong>MUY URGENTE:</strong> Requiere atención esta semana</li>
+                            <li><strong>EXTREMADAMENTE URGENTE:</strong> Dejo todo para hacerla ahora</li>
+                        </ul>
+                        <p class="lesson"><strong>Lección:</strong> CUANDO TODO ES URGENTE, NADA ES URGENTE.</p>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>Lista de Verificación del Entorno</h3>
+                    <div class="checklist">
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Cerrar puertas durante trabajo profundo
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Colocar móvil fuera de vista y alcance
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Desactivar notificaciones no esenciales
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Mantener mesa despejada
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Establecer horarios específicos para email
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Comunicar uso de auriculares como señal
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategy 2 Section -->
+        <section class="slide" id="estrategia-2">
+            <div class="slide-content">
+                <h2 class="slide-title">Estrategia 2: Recuerda Objetivos y Prioridades</h2>
+                
+                <div class="warning-message">
+                    <p><strong>MÁS GRAVE que distraerse es invertir la atención en tareas irrelevantes.</strong></p>
+                    <p>Tu TNI (Tarea No Importante) o cualquier otra tarea "que no te lleva a ningún sitio".</p>
+                </div>
+
+                <div class="daily-question">
+                    <h3>La Pregunta Diaria</h3>
+                    <div class="question-box">
+                        <p>Cada mañana, pregúntate: <strong>¿Cuál es la única tarea que, si la completas hoy, te acercará a tus objetivos principales?</strong></p>
+                        <p class="emphasis">¿Cuál es tu TMI (Tarea Más Importante)?</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Escribe tu TMI para mañana:</label>
+                        <textarea class="form-control" rows="2" placeholder="Mi tarea más importante para mañana es..."></textarea>
+                    </div>
+                </div>
+
+                <div class="visibility-tips">
+                    <h3>Haz Visibles tus Objetivos</h3>
+                    <ul class="tips-list">
+                        <li>Utiliza fondos de pantalla con recordatorios</li>
+                        <li>Ten un tablero físico en la oficina que te inspire</li>
+                        <li>Post-it en lugares visibles</li>
+                        <li>Escríbelo en tu escritorio</li>
+                    </ul>
+                </div>
+
+                <div class="weekly-review">
+                    <h3>Revisión Semanal</h3>
+                    <div class="review-box">
+                        <p>Cada domingo o cada viernes por la tarde, <strong>DEDICA 15 MINUTOS A DECIDIR QUÉ 3 COSAS</strong> vas a hacer la próxima semana.</p>
+                        <p class="warning"><strong>SOLO 3, no te animes.</strong></p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Mis 3 objetivos para la próxima semana:</label>
+                        <input type="text" class="form-control" placeholder="1. Objetivo principal">
+                        <input type="text" class="form-control" placeholder="2. Objetivo secundario">
+                        <input type="text" class="form-control" placeholder="3. Objetivo terciario">
+                    </div>
+                </div>
+
+                <div class="purpose-questions">
+                    <h3>Preguntas de Propósito</h3>
+                    <div class="questions-grid">
+                        <div class="question-card">
+                            <h4>¿Por qué HAGO LO QUE HAGO?</h4>
+                            <textarea class="form-control" rows="2" placeholder="Mi respuesta..."></textarea>
+                        </div>
+                        <div class="question-card">
+                            <h4>¿Cuál ES MI INTENCIÓN?</h4>
+                            <textarea class="form-control" rows="2" placeholder="Mi intención es..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="priority-matrix">
+                    <h3>Matriz de Prioridades</h3>
+                    <div class="matrix">
+                        <div class="matrix-quadrant important-urgent">
+                            <h4>Importante + Urgente</h4>
+                            <p>Crisis, emergencias</p>
+                        </div>
+                        <div class="matrix-quadrant important-not-urgent">
+                            <h4>Importante + No Urgente</h4>
+                            <p>Planificación, prevención</p>
+                            <span class="focus-here">¡ENFÓCATE AQUÍ!</span>
+                        </div>
+                        <div class="matrix-quadrant not-important-urgent">
+                            <h4>No Importante + Urgente</h4>
+                            <p>Interrupciones, llamadas</p>
+                        </div>
+                        <div class="matrix-quadrant not-important-not-urgent">
+                            <h4>No Importante + No Urgente</h4>
+                            <p>Distracciones, pérdidas de tiempo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="remember-quote">
+                    <p class="quote">"Si todo es importante, nada lo es."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategy 3 Section -->
+        <section class="slide" id="estrategia-3">
+            <div class="slide-content">
+                <h2 class="slide-title">Estrategia 3: Optimiza tu Mentalidad</h2>
+                
+                <div class="mind-stats">
+                    <div class="stat-row">
+                        <div class="stat">
+                            <span class="stat-number">47</span>
+                            <span class="stat-label">segundos</span>
+                            <p>LA MENTE SALTA ENTRE TAREAS</p>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">+20</span>
+                            <span class="stat-label">minutos</span>
+                            <p>para recuperar el foco completo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="challenge-section">
+                    <h3>El Reto Más Profundo</h3>
+                    <p>Es tu relación con las distracciones: <strong>cómo respondes mentalmente cuando aparecen</strong>.</p>
+                </div>
+
+                <div class="reflection-exercise">
+                    <h3>🔍 Ejercicio de Reflexión Semanal</h3>
+                    <div class="exercise-box">
+                        <p><strong>Dedica 20 minutos en solitario con papel y boli</strong> para detectar qué te dispersa y por qué.</p>
+                        <p class="insight">Habitualmente son preocupaciones de cosas que nunca ocurrirán o problemas que debes resolver, pero no te atreves a tomar acción por miedo a equivocarte.</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">¿Qué patrones de distracción has identificado?</label>
+                        <textarea class="form-control" rows="3" placeholder="Ejemplo: Cuando tengo que escribir un informe difícil, empiezo a revisar redes sociales..."></textarea>
+                    </div>
+                </div>
+
+                <div class="conversation-tip">
+                    <h3>💬 Conversación Directa</h3>
+                    <div class="tip-box">
+                        <p>Conversa abiertamente con quienes más te interrumpen.</p>
+                        <p class="emphasis">Una charla incómoda de 5 minutos puede ahorrar horas de frustración.</p>
+                    </div>
+                </div>
+
+                <div class="flow-triggers">
+                    <h3>⚡ Disparadores de Flujo</h3>
+                    <p>Identifica y respeta tus propios "disparadores de flujo": un tipo de música, un ritual previo a trabajar, un espacio concreto.</p>
+                    
+                    <div class="ritual-example">
+                        <h4>Ejemplo de Ritual:</h4>
+                        <p><em>"Para mí, ponerme los auriculares significa que voy a trabajar en modo 'trabajo profundo'."</em></p>
+                    </div>
+
+                    <div class="ritual-options">
+                        <h4>Otros rituales que puedes probar:</h4>
+                        <div class="ritual-grid">
+                            <div class="ritual-item">🎵 Tipo específico de música</div>
+                            <div class="ritual-item">🕯️ Encender una vela aromática</div>
+                            <div class="ritual-item">💧 Colocar botella de agua específica</div>
+                            <div class="ritual-item">📝 Escribir 3 objetivos del bloque</div>
+                            <div class="ritual-item">🧘 2 minutos de respiración</div>
+                            <div class="ritual-item">☕ Preparar café/té especial</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Diseña tu ritual de trabajo profundo:</label>
+                        <textarea class="form-control" rows="2" placeholder="Mi ritual será..."></textarea>
+                    </div>
+                </div>
+
+                <div class="mental-tools">
+                    <h3>🧠 Herramientas Mentales</h3>
+                    <div class="tools-grid">
+                        <div class="tool-card">
+                            <h4>1. Saber manejar la incomodidad</h4>
+                            <p>Reconocer cuando quieres escapar y preguntarte: "¿Qué estoy evitando exactamente?"</p>
+                        </div>
+                        
+                        <div class="tool-card">
+                            <h4>2. Evitar desencadenantes internos</h4>
+                            <p>Si el problema es el miedo a decidir, crea sistemas: intuición, lista de pros/contras, o incluso una moneda.</p>
+                        </div>
+                        
+                        <div class="tool-card">
+                            <h4>3. Planificar tiempo para TRACCIÓN</h4>
+                            <p>"No puedes llamar a algo una distracción si no sabes DE QUÉ TE DISTRAE"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calendar-check">
+                    <h3>📅 ¿Cómo está tu calendario?</h3>
+                    <div class="calendar-options">
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Mi calendario está planificado para la semana
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Tengo bloques específicos para trabajo profundo
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> He reservado tiempo para tareas importantes (no urgentes)
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Tengo tiempo bloqueado para procesar emails
+                        </label>
+                    </div>
+                    <p class="calendar-insight">Si no planificas, NO ESTÁS PLANIFICANDO TU DÍA, NI TU VIDA.</p>
+                </div>
+
+                <div class="mindset-summary">
+                    <h3>Resumen de la Estrategia Mental</h3>
+                    <ol class="summary-list">
+                        <li><strong>Identifica</strong> qué te dispersa y por qué</li>
+                        <li><strong>Conversa</strong> con quienes te interrumpen</li>
+                        <li><strong>Crea rituales</strong> que activen tu modo enfoque</li>
+                        <li><strong>Planifica</strong> bloques de tiempo protegidos</li>
+                        <li><strong>Maneja</strong> la incomodidad en lugar de escapar</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="slide" id="call-to-action">
+            <div class="slide-content">
+                <h2 class="slide-title">Llamada a la Acción</h2>
+                
+                <div class="action-intro">
+                    <p class="big-text">Hoy mismo, elige una acción concreta para poner en práctica:</p>
+                </div>
+
+                <div class="action-options">
+                    <div class="action-grid">
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="notifications">
+                            <div class="action-content">
+                                <h3>🔇 Silenciar Notificaciones</h3>
+                                <p>Desactiva todas las notificaciones no esenciales de tu móvil y ordenador</p>
+                            </div>
+                        </label>
+
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="time-blocks">
+                            <div class="action-content">
+                                <h3>⏰ Agendar Bloques de Tiempo</h3>
+                                <p>Programa bloques específicos para trabajo profundo en tu calendario</p>
+                            </div>
+                        </label>
+
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="team-conversation">
+                            <div class="action-content">
+                                <h3>💬 Conversar con tu Equipo</h3>
+                                <p>Establece reglas claras sobre cuándo puedes ser interrumpido</p>
+                            </div>
+                        </label>
+
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="workspace">
+                            <div class="action-content">
+                                <h3>🗃️ Organizar Espacio de Trabajo</h3>
+                                <p>Elimina distracciones físicas y crea un entorno propicio</p>
+                            </div>
+                        </label>
+
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="ritual">
+                            <div class="action-content">
+                                <h3>🎧 Crear Ritual de Enfoque</h3>
+                                <p>Desarrolla un ritual personal que active tu modo trabajo profundo</p>
+                            </div>
+                        </label>
+
+                        <label class="action-card">
+                            <input type="radio" name="main-action" value="weekly-review">
+                            <div class="action-content">
+                                <h3>📋 Implementar Revisión Semanal</h3>
+                                <p>Dedica 15 minutos semanales a definir tus 3 prioridades</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="commitment-section">
+                    <h3>Mi Compromiso</h3>
+                    <div class="form-group">
+                        <label class="form-label">Describe específicamente qué vas a hacer y cuándo:</label>
+                        <textarea class="form-control" rows="3" placeholder="Me comprometo a... Esta semana voy a..."></textarea>
+                    </div>
+                </div>
+
+                <div class="final-message">
+                    <div class="message-box">
+                        <h3>Recuerda</h3>
+                        <p class="key-message">Tu atención es mucho más valiosa que el tiempo y la energía, porque <strong>sin ella, ambos se pierden</strong>.</p>
+                    </div>
+                </div>
+
+                <div class="summary-stats">
+                    <h3>Lo que has aprendido hoy:</h3>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <span class="summary-number">90%</span>
+                            <p>de las distracciones son internas</p>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-number">25</span>
+                            <p>minutos para recuperar el foco</p>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-number">3</span>
+                            <p>estrategias principales</p>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-number">1</span>
+                            <p>acción concreta para empezar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="next-steps">
+                    <h3>Próximos Pasos</h3>
+                    <div class="steps-list">
+                        <div class="step-item">
+                            <span class="step-number">1</span>
+                            <p>Implementa la acción que has elegido en las próximas 24 horas</p>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-number">2</span>
+                            <p>Programa tu primera revisión semanal para este viernes</p>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-number">3</span>
+                            <p>Evalúa tu progreso después de una semana</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-completion">
+                    <button class="btn btn--primary btn--lg" id="completeCourse">Completar Curso</button>
+                    <button class="btn btn--outline btn--lg" id="reviewNotes">Revisar Mis Notas</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation Controls -->
+    <div class="nav-controls">
+        <button class="btn btn--secondary" id="prevBtn">← Anterior</button>
+        <button class="btn btn--primary" id="nextBtn">Siguiente →</button>
+    </div>
+
+    <!-- Notes Modal -->
+    <div class="modal hidden" id="notesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Mis Notas del Curso</h3>
+                <button class="modal-close" id="closeNotes">&times;</button>
+            </div>
+            <div class="modal-body">
+                <textarea class="form-control notes-area" id="personalNotes" rows="10" placeholder="Escribe aquí tus notas personales del curso..."></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="clearNotes">Limpiar</button>
+                <button class="btn btn--primary" id="saveNotes">Guardar Notas</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
